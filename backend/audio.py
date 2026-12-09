@@ -15,6 +15,7 @@ def split_audio(input_file, output_dir, part_size_mb):
             "-show_entries", "format=duration,bit_rate",
             "-of", "json"
         ],
+        
         capture_output=True,
         text=True,
         check=True
